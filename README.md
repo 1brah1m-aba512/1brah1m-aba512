@@ -22,7 +22,21 @@ Computer Science & Informatics graduate specializing in **Artificial Intelligenc
 
 ### Featured Projects
 
-####  Autonomous Rocket Lander — PSO + Kolmogorov-Arnold Networks (KAN)
+#### [PatchAnvil](https://github.com/1brah1m-aba512/patchanvil) — Test-Driven Bug-Fixing CLI Agent
+> *Public Repo · Pure Python 3.11+ (Zero Runtime Dependencies) · 137 Tests · CI Passing*
+
+Built a pure-Python autonomous debugging CLI agent that runs `pytest` inside a guarded subprocess, investigates stack traces with read/search/edit tools, verifies patches via compile checks and test re-runs, and rolls back broken edits automatically.
+
+| Benchmark *(15-Task Eval Suite)* | Single-Shot LLM | PatchAnvil Agent Loop | Hard-Tier Lift |
+| :--- | :---: | :---: | :---: |
+| **Nemotron 3 Ultra** *(OpenRouter)* | 9/15 (60.0%) | **15/15 (100.0%)** | **1/5 → 5/5** |
+| **Gemini 3.5 Flash-Lite** *(Gemini API)* | 9/15 (60.0%) | **12/15 (80.0%)** | **1/5 → 4/5** |
+
+- Enforces workspace path confinement (including hardlink checks), test-file & config edit locks, secret isolation, bounded I/O, and JSON/Markdown execution traces across Gemini, OpenRouter, and local Ollama.
+
+---
+
+#### Autonomous Rocket Lander — PSO + Kolmogorov-Arnold Networks (KAN)
 > *Final-Year AI Research Project · Python, NumPy, HTML5 Canvas*
 
 Built a from-scratch **`[6 → 4 → 2]` Kolmogorov-Arnold Network** (384 parameters, cubic B-splines) trained with **parallel multi-core Particle Swarm Optimization** to autonomously land a SpaceX-style vertical rocket under nonlinear 2D physics and crosswinds up to 50 km/h.
@@ -38,7 +52,7 @@ Built a from-scratch **`[6 → 4 → 2]` Kolmogorov-Arnold Network** (384 parame
 
 ---
 
-####  IronTrack — Offline-First Workout Tracker & Physique Vault
+#### IronTrack — Offline-First Workout Tracker & Physique Vault
 > *Private Commercial Project · v1.2.1 · Submitted for Google Play Production*
 
 Privacy-first fitness tracker designed to run completely offline with zero account lock-in.
@@ -66,6 +80,8 @@ Privacy-first fitness tracker designed to run completely offline with zero accou
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
 ![SQLite / Room](https://img.shields.io/badge/SQLite%20%2F%20Room-111827?style=flat-square&logo=sqlite&logoColor=003B57)
+![pytest](https://img.shields.io/badge/pytest-111827?style=flat-square&logo=pytest&logoColor=0A9EDC)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF)
 
 ---
 
