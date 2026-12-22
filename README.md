@@ -22,7 +22,7 @@ Computer Science & Informatics graduate specializing in **Artificial Intelligenc
 
 ### Featured Projects
 
-#### 🚀 Autonomous Rocket Lander — PSO + Kolmogorov-Arnold Networks (KAN)
+####  Autonomous Rocket Lander — PSO + Kolmogorov-Arnold Networks (KAN)
 > *Final-Year AI Research Project · Python, NumPy, HTML5 Canvas*
 
 Built a from-scratch **`[6 → 4 → 2]` Kolmogorov-Arnold Network** (384 parameters, cubic B-splines) trained with **parallel multi-core Particle Swarm Optimization** to autonomously land a SpaceX-style vertical rocket under nonlinear 2D physics and crosswinds up to 50 km/h.
@@ -38,7 +38,7 @@ Built a from-scratch **`[6 → 4 → 2]` Kolmogorov-Arnold Network** (384 parame
 
 ---
 
-#### 🏋️ IronTrack — Offline-First Workout Tracker & Physique Vault
+####  IronTrack — Offline-First Workout Tracker & Physique Vault
 > *Private Commercial Project · v1.2.1 · Submitted for Google Play Production*
 
 Privacy-first fitness tracker designed to run completely offline with zero account lock-in.
