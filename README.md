@@ -23,7 +23,7 @@ Computer Science & Informatics graduate specializing in **Artificial Intelligenc
 ### Featured Projects
 
 #### [PatchAnvil](https://github.com/1brah1m-aba512/patchanvil) — Test-Driven Bug-Fixing CLI Agent
-> *Public Repo · Pure Python 3.11+ (Zero Runtime Dependencies) · 137 Tests · CI Passing*
+> *Public Repo · Pure Python 3.11+ (Zero Runtime Dependencies) · 141 Tests · CI Passing*
 
 Built a pure-Python autonomous debugging CLI agent that runs `pytest` inside a guarded subprocess, investigates stack traces with read/search/edit tools, verifies patches via compile checks and test re-runs, and rolls back broken edits automatically.
 
