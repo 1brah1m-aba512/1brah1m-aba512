@@ -31,8 +31,9 @@ Built a pure-Python autonomous debugging CLI agent that runs `pytest` inside a g
 | :--- | :---: | :---: | :---: |
 | **Nemotron 3 Ultra** *(OpenRouter)* | 9/15 (60.0%) | **15/15 (100.0%)** | **1/5 → 5/5** |
 | **Gemini 3.5 Flash-Lite** *(Gemini API)* | 8/15 (53.3%) | **15/15 (100.0%)** | **1/5 → 5/5** |
+| **Qwen3.5-4B Q4_K_M** *(Local RTX 2050 4 GB, offline)* | 5/15 (33.3%) | **13/15 (86.7%)** | **1/5 → 4/5** |
 
-- Enforces workspace path confinement (including hardlink checks), test-file & config edit locks, secret isolation, bounded I/O, and JSON/Markdown execution traces across Gemini, OpenRouter, and local Ollama.
+- Enforces workspace path confinement (including hardlink checks), test-file & config edit locks, secret isolation, bounded I/O, and JSON/Markdown execution traces across Gemini, OpenRouter, and local Ollama / llama.cpp.
 - **Real-world OSS validation (SWE-bench style):** Replayed real historical bug commits in isolated checkouts — fixed [`pallets/click`](https://github.com/pallets/click) (`f67c2bb`, 38s, 5 steps, **2,091 full-suite tests passing** with 0 regressions) and [`pypa/packaging`](https://github.com/pypa/packaging) (`31b2d01`, PR #1492, 4 steps, **semantically identical** to the upstream maintainer's fix) using `Nemotron 3 Ultra`.
 
 ---
